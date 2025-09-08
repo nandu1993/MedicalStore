@@ -628,6 +628,12 @@
     <None Include="Resources\if_contact-new_9230.png" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Access_DB\MedicalStore.accdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Access_DB\MedicalStore.mdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
     <Content Include="ModelAdmin.Context.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
       <LastGenOutput>ModelAdmin.Context.cs</LastGenOutput>

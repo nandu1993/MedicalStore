@@ -18,6 +18,8 @@ namespace MedicalStore
         {
             InitializeComponent();
             int_data();
+            Txtuser.Text = "admin@gmail.com";
+            Txtpassword.Text = "2523";
         }
 
         private void Login_Load(object sender, EventArgs e)

@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|c:\\users\\fuggi\\downloads\\kashipara.com_medical-store-management-s\\medical store\\medicalstore\\chemicalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|solutionrelative:medicalstore\\chemicalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|c:\\users\\fuggi\\downloads\\kashipara.com_medical-store-management-s\\medical store\\medicalstore\\chemicalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|solutionrelative:medicalstore\\chemicalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|c:\\users\\fuggi\\downloads\\kashipara.com_medical-store-management-s\\medical store\\medicalstore\\creport form\\csales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|solutionrelative:medicalstore\\creport form\\csales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|c:\\users\\fuggi\\downloads\\kashipara.com_medical-store-management-s\\medical store\\medicalstore\\creport form\\csales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|solutionrelative:medicalstore\\creport form\\csales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|c:\\users\\fuggi\\downloads\\kashipara.com_medical-store-management-s\\medical store\\medicalstore\\creport form\\csales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|solutionrelative:medicalstore\\creport form\\csales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|c:\\users\\fuggi\\downloads\\kashipara.com_medical-store-management-s\\medical store\\medicalstore\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|solutionrelative:medicalstore\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|c:\\users\\fuggi\\downloads\\kashipara.com_medical-store-management-s\\medical store\\medicalstore\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|solutionrelative:medicalstore\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|c:\\users\\fuggi\\downloads\\kashipara.com_medical-store-management-s\\medical store\\medicalstore\\creport form\\cpurchaseform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -159,10 +159,6 @@
       "RelativeMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|solutionrelative:medicalstore\\infoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|c:\\users\\fuggi\\downloads\\kashipara.com_medical-store-management-s\\medical store\\medicalstore\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|solutionrelative:medicalstore\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|c:\\users\\fuggi\\downloads\\kashipara.com_medical-store-management-s\\medical store\\medicalstore\\productmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|solutionrelative:medicalstore\\productmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
@@ -193,10 +189,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|c:\\users\\fuggi\\downloads\\kashipara.com_medical-store-management-s\\medical store\\medicalstore\\waiting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|solutionrelative:medicalstore\\waiting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|c:\\users\\fuggi\\downloads\\kashipara.com_medical-store-management-s\\medical store\\medicalstore\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8747DD1C-120F-4B29-AFE3-B167C85275F6}|MedicalStore\\MedicalStore.csproj|solutionrelative:medicalstore\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -206,49 +198,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ChemicalForm.cs",
-              "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\ChemicalForm.cs",
-              "RelativeDocumentMoniker": "MedicalStore\\ChemicalForm.cs",
-              "ToolTip": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\ChemicalForm.cs",
-              "RelativeToolTip": "MedicalStore\\ChemicalForm.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAowEIAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T11:11:59.5Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "ChemicalForm.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\ChemicalForm.cs",
-              "RelativeDocumentMoniker": "MedicalStore\\ChemicalForm.cs",
-              "ToolTip": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\ChemicalForm.cs [Design]",
-              "RelativeToolTip": "MedicalStore\\ChemicalForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T11:11:58.625Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "CSales.cs",
               "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\CReport Form\\CSales.cs",
               "RelativeDocumentMoniker": "MedicalStore\\CReport Form\\CSales.cs",
               "ToolTip": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\CReport Form\\CSales.cs",
               "RelativeToolTip": "MedicalStore\\CReport Form\\CSales.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAAAB8AAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-08T11:11:09.922Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "CSales.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\CReport Form\\CSales.cs",
               "RelativeDocumentMoniker": "MedicalStore\\CReport Form\\CSales.cs",
@@ -282,6 +249,31 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-08T11:10:45.565Z",
               "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\Login.cs",
+              "RelativeDocumentMoniker": "MedicalStore\\Login.cs",
+              "ToolTip": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\Login.cs [Design]",
+              "RelativeToolTip": "MedicalStore\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T10:37:07.236Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\Login.cs",
+              "RelativeDocumentMoniker": "MedicalStore\\Login.cs",
+              "ToolTip": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\Login.cs",
+              "RelativeToolTip": "MedicalStore\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T19:02:06.725Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -686,18 +678,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 39,
-              "Title": "Login.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\Login.cs",
-              "RelativeDocumentMoniker": "MedicalStore\\Login.cs",
-              "ToolTip": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\Login.cs [Design]",
-              "RelativeToolTip": "MedicalStore\\Login.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T10:37:07.236Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
               "Title": "ProductMaster.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\ProductMaster.cs",
               "RelativeDocumentMoniker": "MedicalStore\\ProductMaster.cs",
@@ -709,7 +689,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 40,
               "Title": "packages.config",
               "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\packages.config",
               "RelativeDocumentMoniker": "MedicalStore\\packages.config",
@@ -722,7 +702,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 41,
               "Title": "Purchaseform.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\Purchaseform.cs",
               "RelativeDocumentMoniker": "MedicalStore\\Purchaseform.cs",
@@ -734,7 +714,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 43,
               "Title": "Register.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\Register.cs",
               "RelativeDocumentMoniker": "MedicalStore\\Register.cs",
@@ -746,7 +726,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 44,
               "Title": "Saleform.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\Saleform.cs",
               "RelativeDocumentMoniker": "MedicalStore\\Saleform.cs",
@@ -770,7 +750,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 45,
               "Title": "SupplierMaster.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\SupplierMaster.cs",
               "RelativeDocumentMoniker": "MedicalStore\\SupplierMaster.cs",
@@ -782,7 +762,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 46,
               "Title": "waiting.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\waiting.cs",
               "RelativeDocumentMoniker": "MedicalStore\\waiting.cs",
@@ -794,7 +774,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 42,
               "Title": "Rack.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\Rack.cs",
               "RelativeDocumentMoniker": "MedicalStore\\Rack.cs",
@@ -803,19 +783,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-08T10:36:33.582Z",
               "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "Login.cs",
-              "DocumentMoniker": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\Login.cs",
-              "RelativeDocumentMoniker": "MedicalStore\\Login.cs",
-              "ToolTip": "C:\\Users\\Fuggi\\Downloads\\kashipara.com_medical-store-management-s\\Medical Store\\MedicalStore\\Login.cs",
-              "RelativeToolTip": "MedicalStore\\Login.cs",
-              "ViewState": "AgIAAFUAAAAAAAAAAAApwGMAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T19:02:06.725Z",
-              "EditorCaption": ""
             }
           ]
         }

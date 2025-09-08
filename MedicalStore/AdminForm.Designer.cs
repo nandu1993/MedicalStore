@@ -36,8 +36,6 @@
             this.employeeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.accountToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.EmployeeRegisterToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.excelGenerateToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.printerSettingsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.masterToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.supplierMasterToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -75,7 +73,6 @@
             this.utilityToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.calculatorToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.wordDocumentToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.dBBackupToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.windowsMenu = new System.Windows.Forms.ToolStripMenuItem();
             this.toolBarToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.statusBarToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -136,6 +133,9 @@
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             this.circularPictureBox2 = new MedicalStore.CircularPictureBox();
             this.circularPictureBox1 = new MedicalStore.CircularPictureBox();
+            this.excelGenerateToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.printerSettingsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.dBBackupToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip.SuspendLayout();
             this.statusStrip.SuspendLayout();
             this.Txtpanel.SuspendLayout();
@@ -188,7 +188,7 @@
             this.employeeToolStripMenuItem});
             this.infoToolStripMenuItem.Image = global::MedicalStore.Properties.Resources.if_personal_information_47997;
             this.infoToolStripMenuItem.Name = "infoToolStripMenuItem";
-            this.infoToolStripMenuItem.Size = new System.Drawing.Size(170, 22);
+            this.infoToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.infoToolStripMenuItem.Text = "Info";
             // 
             // employeeToolStripMenuItem
@@ -204,7 +204,7 @@
             this.EmployeeRegisterToolStripMenuItem});
             this.accountToolStripMenuItem.Image = global::MedicalStore.Properties.Resources.if_hire_me_54421;
             this.accountToolStripMenuItem.Name = "accountToolStripMenuItem";
-            this.accountToolStripMenuItem.Size = new System.Drawing.Size(170, 22);
+            this.accountToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.accountToolStripMenuItem.Text = "Account";
             // 
             // EmployeeRegisterToolStripMenuItem
@@ -214,20 +214,6 @@
             this.EmployeeRegisterToolStripMenuItem.Size = new System.Drawing.Size(188, 22);
             this.EmployeeRegisterToolStripMenuItem.Text = "Employee Register";
             this.EmployeeRegisterToolStripMenuItem.Click += new System.EventHandler(this.EmployeeRegisterToolStripMenuItem_Click);
-            // 
-            // excelGenerateToolStripMenuItem
-            // 
-            this.excelGenerateToolStripMenuItem.Name = "excelGenerateToolStripMenuItem";
-            this.excelGenerateToolStripMenuItem.Size = new System.Drawing.Size(170, 22);
-            this.excelGenerateToolStripMenuItem.Text = "Excel Generate";
-            this.excelGenerateToolStripMenuItem.Click += new System.EventHandler(this.excelGenerateToolStripMenuItem_Click);
-            // 
-            // printerSettingsToolStripMenuItem
-            // 
-            this.printerSettingsToolStripMenuItem.Name = "printerSettingsToolStripMenuItem";
-            this.printerSettingsToolStripMenuItem.Size = new System.Drawing.Size(170, 22);
-            this.printerSettingsToolStripMenuItem.Text = "Printer Settings";
-            this.printerSettingsToolStripMenuItem.Click += new System.EventHandler(this.printerSettingsToolStripMenuItem_Click);
             // 
             // masterToolStripMenuItem
             // 
@@ -526,21 +512,14 @@
             // calculatorToolStripMenuItem
             // 
             this.calculatorToolStripMenuItem.Name = "calculatorToolStripMenuItem";
-            this.calculatorToolStripMenuItem.Size = new System.Drawing.Size(177, 22);
+            this.calculatorToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.calculatorToolStripMenuItem.Text = "Calculator";
             // 
             // wordDocumentToolStripMenuItem
             // 
             this.wordDocumentToolStripMenuItem.Name = "wordDocumentToolStripMenuItem";
-            this.wordDocumentToolStripMenuItem.Size = new System.Drawing.Size(177, 22);
+            this.wordDocumentToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.wordDocumentToolStripMenuItem.Text = "Word Document";
-            // 
-            // dBBackupToolStripMenuItem
-            // 
-            this.dBBackupToolStripMenuItem.Name = "dBBackupToolStripMenuItem";
-            this.dBBackupToolStripMenuItem.Size = new System.Drawing.Size(177, 22);
-            this.dBBackupToolStripMenuItem.Text = "DB Backup";
-            this.dBBackupToolStripMenuItem.Click += new System.EventHandler(this.dBBackupToolStripMenuItem_Click);
             // 
             // windowsMenu
             // 
@@ -682,9 +661,9 @@
             this.metroLabel3.FontWeight = MetroFramework.MetroLabelWeight.Bold;
             this.metroLabel3.Location = new System.Drawing.Point(499, 9);
             this.metroLabel3.Name = "metroLabel3";
-            this.metroLabel3.Size = new System.Drawing.Size(174, 25);
+            this.metroLabel3.Size = new System.Drawing.Size(217, 25);
             this.metroLabel3.TabIndex = 13;
-            this.metroLabel3.Text = "Stuti Medical Store";
+            this.metroLabel3.Text = "Dominate Medical Store";
             this.metroLabel3.UseCustomBackColor = true;
             // 
             // TxtShowName
@@ -1240,6 +1219,27 @@
             this.circularPictureBox1.Size = new System.Drawing.Size(47, 48);
             this.circularPictureBox1.TabIndex = 20;
             this.circularPictureBox1.TabStop = false;
+            // 
+            // excelGenerateToolStripMenuItem
+            // 
+            this.excelGenerateToolStripMenuItem.Name = "excelGenerateToolStripMenuItem";
+            this.excelGenerateToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.excelGenerateToolStripMenuItem.Text = "Excel Generate";
+            this.excelGenerateToolStripMenuItem.Click += new System.EventHandler(this.excelGenerateToolStripMenuItem_Click);
+            // 
+            // printerSettingsToolStripMenuItem
+            // 
+            this.printerSettingsToolStripMenuItem.Name = "printerSettingsToolStripMenuItem";
+            this.printerSettingsToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.printerSettingsToolStripMenuItem.Text = "Printer Settings";
+            this.printerSettingsToolStripMenuItem.Click += new System.EventHandler(this.printerSettingsToolStripMenuItem_Click);
+            // 
+            // dBBackupToolStripMenuItem
+            // 
+            this.dBBackupToolStripMenuItem.Name = "dBBackupToolStripMenuItem";
+            this.dBBackupToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.dBBackupToolStripMenuItem.Text = "DB Backup";
+            this.dBBackupToolStripMenuItem.Click += new System.EventHandler(this.dBBackupToolStripMenuItem_Click);
             // 
             // AdminForm
             // 

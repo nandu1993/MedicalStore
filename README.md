@@ -107,4 +107,4 @@ SQLite tests cover persistence, exact money/quantity handling, transaction rollb
 
 The real SQL Server integration test is skipped unless `MEDICALSTORE_TEST_SQL` is set to an **isolated test server** connection string. It creates and drops its own uniquely named database (requires `CREATE DATABASE`), applies the actual stored-procedure script, exercises posting/rollback and imports representative legacy data. Do not point it at a production account/server.
 
-GitHub Actions runs SQLite tests, an isolated SQL Server 2022 integration test, and a Windows build/publish. It uploads self-contained desktop and migration tool artifacts. A green build does not replace a manual Windows UI/printer check.
+GitHub Actions runs SQLite tests, an isolated SQL Server 2022 integration test, and a Windows form startup/data-binding smoke test plus build/publish. It uploads self-contained desktop and migration tool artifacts. A green build does not replace a manual Windows UI/printer check.

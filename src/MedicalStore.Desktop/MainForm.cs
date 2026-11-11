@@ -5,10 +5,11 @@ namespace MedicalStore.Desktop;
 internal sealed class MainForm : Form
 {
     private readonly Store store;
+    private readonly bool failFast;
     private readonly TabControl tabs=new(){Dock=DockStyle.Fill};
     private readonly List<Action> refresh=[];
     public static DataGridView Grid()=>new(){Dock=DockStyle.Fill,ReadOnly=true,AllowUserToAddRows=false,AllowUserToDeleteRows=false,AutoSizeColumnsMode=DataGridViewAutoSizeColumnsMode.DisplayedCells,SelectionMode=DataGridViewSelectionMode.FullRowSelect,MultiSelect=false,BackgroundColor=Color.White,RowHeadersVisible=false};
-    private void Run(Action action){try{action();}catch(Exception ex){MessageBox.Show(this,ex.Message,"MedicalStore",MessageBoxButtons.OK,MessageBoxIcon.Error);}}
+    private void Run(Action action){try{action();}catch(Exception ex){if(failFast)throw;MessageBox.Show(this,ex.Message,"MedicalStore",MessageBoxButtons.OK,MessageBoxIcon.Error);}}
     private static Button Button(string title,Action action){var b=new Button{Text=title,AutoSize=true};b.Click+=(_,_)=>action();return b;}
     private (DataGridView Grid,FlowLayoutPanel Bar) Page(string title)
     {
@@ -17,9 +18,9 @@ internal sealed class MainForm : Form
         bar.Controls.Add(Button("Export CSV",()=>Run(()=>ReportView.Export(grid,this))));
         bar.Controls.Add(Button("Print / PDF",()=>Run(()=>ReportView.Print(grid,title,this))));return(grid,bar);
     }
-    public MainForm(Store store)
+    public MainForm(Store store,bool failFast=false)
     {
-        this.store=store;Text="MedicalStore — .NET 10 | "+store.Options.Provider;Width=1400;Height=900;StartPosition=FormStartPosition.CenterScreen;
+        this.store=store;this.failFast=failFast;Text="MedicalStore — .NET 10 | "+store.Options.Provider;Width=1400;Height=900;StartPosition=FormStartPosition.CenterScreen;
         var menu=new FlowLayoutPanel{Dock=DockStyle.Top,Height=48,Padding=new Padding(5)};
         menu.Controls.AddRange([Button("New purchase / opening stock",()=>Run(()=>Invoice(true))),Button("New sale",()=>Run(()=>Invoice(false))),Button("Refresh",()=>Run(RefreshAll)),Button("Backup SQLite",()=>Run(Backup)),Button("Export app data (JSON)",()=>Run(Export)),Button("Storage location",()=>MessageBox.Show(this,store.Options.IsSqlite?store.Options.DatabasePath:"SQL Server (connection configured in appsettings.local.json)"))]);
         Controls.Add(tabs);Controls.Add(menu);

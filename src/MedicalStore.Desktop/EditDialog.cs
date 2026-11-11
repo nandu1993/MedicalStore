@@ -14,7 +14,7 @@ internal sealed class EditDialog : Form
         Control control;
         if(choices!=null)
         {
-            var combo=new ComboBox{DropDownStyle=ComboBoxStyle.DropDownList,DataSource=choices}; combo.SelectedItem=value?.ToString()??choices[0]; control=combo;
+            var combo=new ComboBox{DropDownStyle=ComboBoxStyle.DropDownList}; combo.Items.AddRange(choices); combo.SelectedItem=value?.ToString()??choices[0]; control=combo;
         }
         else if(value is decimal number)
             control=new NumericUpDown{DecimalPlaces=3,Maximum=1_000_000_000,Minimum=0,Value=number,ThousandsSeparator=true};

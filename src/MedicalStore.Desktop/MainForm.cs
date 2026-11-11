@@ -9,6 +9,11 @@ internal sealed class MainForm : Form
     private readonly TabControl tabs=new(){Dock=DockStyle.Fill};
     private readonly List<Action> refresh=[];
     public static DataGridView Grid()=>new(){Dock=DockStyle.Fill,ReadOnly=true,AllowUserToAddRows=false,AllowUserToDeleteRows=false,AutoSizeColumnsMode=DataGridViewAutoSizeColumnsMode.DisplayedCells,SelectionMode=DataGridViewSelectionMode.FullRowSelect,MultiSelect=false,BackgroundColor=Color.White,RowHeadersVisible=false};
+    private static ComboBox Choice(params string[] values)
+    {
+        var combo=new ComboBox{DropDownStyle=ComboBoxStyle.DropDownList,Width=120};
+        combo.Items.AddRange(values);combo.SelectedIndex=0;return combo;
+    }
     private void Run(Action action){try{action();}catch(Exception ex){if(failFast)throw;MessageBox.Show(this,ex.Message,"MedicalStore",MessageBoxButtons.OK,MessageBoxIcon.Error);}}
     private static Button Button(string title,Action action){var b=new Button{Text=title,AutoSize=true};b.Click+=(_,_)=>action();return b;}
     private (DataGridView Grid,FlowLayoutPanel Bar) Page(string title)
@@ -31,7 +36,7 @@ internal sealed class MainForm : Form
     private void Products()
     {
         var(g,b)=Page("Inventory");var search=new TextBox{Width=220,PlaceholderText="Search name / generic / batch"};
-        var kind=new ComboBox{DropDownStyle=ComboBoxStyle.DropDownList,DataSource=new[]{"All","Medicine","Chemical"},Width=120};
+        var kind=Choice("All","Medicine","Chemical");
         void Load()=>g.DataSource=store.Products().Where(p=>(kind.SelectedIndex==0||p.Kind.ToString()==kind.Text)&&(p.Name+" "+p.GenericName+" "+p.Batch).Contains(search.Text,StringComparison.OrdinalIgnoreCase)).ToList();
         search.TextChanged+=(_,_)=>Run(Load);kind.SelectedIndexChanged+=(_,_)=>Run(Load);b.Controls.AddRange([search,kind]);refresh.Add(Load);
         b.Controls.Add(Button("Add product",()=>Run(()=>EditProduct(null))));b.Controls.Add(Button("Edit selected",()=>Run(()=>{if(g.CurrentRow?.DataBoundItem is Product p)EditProduct(p);})));
@@ -88,7 +93,7 @@ internal sealed class MainForm : Form
     }
     private void SalesReport()
     {
-        var(g,b)=Page("Sales / gross profit");var period=new ComboBox{DropDownStyle=ComboBoxStyle.DropDownList,DataSource=new[]{"Day","Month","Year"},Width=120};
+        var(g,b)=Page("Sales / gross profit");var period=Choice("Day","Month","Year");
         void Load()=>g.DataSource=store.SalesReport(period.Text);period.SelectedIndexChanged+=(_,_)=>Run(Load);b.Controls.Add(period);refresh.Add(Load);
     }
     private void Alerts()

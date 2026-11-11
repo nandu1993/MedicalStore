@@ -1,0 +1,56 @@
+name: Build and test
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sqlite-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: dotnet test tests/MedicalStore.Tests -c Release --logger trx
+  sqlserver-tests:
+    runs-on: ubuntu-latest
+    services:
+      sqlserver:
+        image: mcr.microsoft.com/mssql/server:2022-latest
+        env:
+          ACCEPT_EULA: Y
+          MSSQL_SA_PASSWORD: MedicalStore_CI_Only_926!
+        ports:
+          - 1433:1433
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Wait for isolated test SQL Server
+        shell: bash
+        run: |
+          for attempt in {1..30}; do
+            if docker exec ${{ job.services.sqlserver.id }} /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P 'MedicalStore_CI_Only_926!' -C -Q 'SELECT 1'; then exit 0; fi
+            sleep 2
+          done
+          exit 1
+      - run: dotnet test tests/MedicalStore.Tests -c Release --filter FullyQualifiedName~SqlServerTests --logger trx
+        env:
+          MEDICALSTORE_TEST_SQL: 'Server=localhost,1433;User ID=sa;Password=MedicalStore_CI_Only_926!;Encrypt=True;TrustServerCertificate=True'
+  windows-publish:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: dotnet build MedicalStore.sln -c Release
+      - run: dotnet publish src/MedicalStore.Desktop -c Release -r win-x64 --self-contained true -o artifacts/MedicalStore
+      - run: dotnet publish src/MedicalStore.Migrate -c Release -r win-x64 --self-contained true -o artifacts/Migrate
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MedicalStore-Windows-x64
+          path: artifacts/

@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+.vs/
+packages/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+appsettings.local.json
+TestResults/
+artifacts/
+import-settings*.json
